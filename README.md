@@ -22,6 +22,13 @@ I learn best by building things: implementing algorithms, experimenting with neu
 **Backend and tools:** FastAPI, Git, GitHub, Docker, Expressjs, MongoDB
 
 ## 📌 Featured Projects
+### 🧠 ADAM — Artificially Designed Autonomous Mind
+Built a Transformer-based language model from scratch in PyTorch to explore autoregressive next-token prediction, attention mechanisms, and language-model training
+
+- Architecture: Decoder-only Transformer with causal self-attention, multi-head attention, feed-forward layers, residual connections, and LayerNorm.
+- Model Configuration: 1.134M parameters, 2 Transformer layers, 4 attention heads, embedding dimension of 64, context length of 32 tokens, and dropout of 0.1.
+- Training Pipeline: PyTorch-based training using AdamW optimization, cross-entropy loss, gradient clipping, and train/validation splits on a word-and-punctuation-tokenized Tiny Shakespeare corpus.
+- Autoregressive Generation: Generates text sequentially using learned next-token probabilities, with a saved model checkpoint and configurable training settings.
 
 ### 🏢 N.P associates
 Developed a finance website for N.P Associates to showcase financial and loan-related services.
