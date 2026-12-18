@@ -106,6 +106,8 @@ A PyTorch-based investigation of vanishing gradients, examining activation funct
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/rajesh-phulwaria-b61093315/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/RajeshPhulwaria006)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:phulwariarajesh152@gmail.com)
+[![Medium](https://img.shields.io/badge/Medium-Blogs-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@phulwariarajesh152)
+
 
 <div align="center">
 
