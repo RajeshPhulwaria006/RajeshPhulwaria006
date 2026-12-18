@@ -1,4 +1,9 @@
-# Hi, I'm Rajesh Phulwaria 👋
+<div align="center">
+
+<h1>Rajesh Phulwaria</h1>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7B56F7&width=525&lines=Building+AI+systems.+Exploring+how+they+work" alt="Typing SVG" /></a>
+
+</div>
 
 **AI/ML Developer in Progress • AI Systems Engineering • Deep Learning & Research • Open-Source Contributor**
 
@@ -17,9 +22,40 @@ I learn best by building things: implementing algorithms, experimenting with neu
 
 ## 🧰 Technologies I Use
 
-**Languages:** Python, JavaScript, C++  
-**AI/ML:** PyTorch, TensorFlow, scikit-learn, NumPy, Pandas, Matplotlib  
-**Backend and tools:** FastAPI, Git, GitHub, Docker, Expressjs, MongoDB
+<details>
+<summary>💻 <b>Languages</b></summary>
+<br>
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="40" alt="Python" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=javascript" height="40" alt="JavaScript" /></a>
+<a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" height="40" alt="C++" /></a>
+</details>
+
+<details>
+<summary>🤖 <b>AI / Machine Learning</b></summary>
+<br>
+<a href="https://pytorch.org/"><img src="https://skillicons.dev/icons?i=pytorch" height="40" alt="PyTorch" /></a>
+<a href="https://www.tensorflow.org/"><img src="https://skillicons.dev/icons?i=tensorflow" height="40" alt="TensorFlow" /></a>
+<a href="https://scikit-learn.org/"><img src="https://skillicons.dev/icons?i=sklearn" height="40" alt="scikit-learn" /></a>
+
+<a href="https://numpy.org/">
+  <img src="https://cdn.simpleicons.org/numpy/013243" height="40" alt="NumPy" />
+</a>
+<a href="https://pandas.pydata.org/">
+  <img src="https://cdn.simpleicons.org/pandas/150458" height="40" alt="Pandas" />
+</a>
+
+</details>
+
+<details>
+<summary>⚙️ <b>Backend & Development Tools</b></summary>
+<br>
+<a href="https://fastapi.tiangolo.com/"><img src="https://skillicons.dev/icons?i=fastapi" height="40" alt="FastAPI" /></a>
+<a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express" height="40" alt="Express.js" /></a>
+<a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="MongoDB" /></a>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="40" alt="Git" /></a>
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" /></a>
+<a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" height="40" alt="Docker" /></a>
+</details>
 
 ## 📌 Featured Projects
 ### 🧠 ADAM — Artificially Designed Autonomous Mind
