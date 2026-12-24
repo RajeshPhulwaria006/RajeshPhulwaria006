@@ -86,8 +86,8 @@ A PyTorch-based investigation of vanishing gradients, examining activation funct
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RajeshPhulwaria006&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajeshPhulwaria006&layout=compact&theme=transparent&hide_border=true" height="165" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=RajeshPhulwaria006&show_icons=true&theme=transparent&hide=contribs&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajeshPhulwaria006&&hide=jupyter%20notebook&layout=compact&theme=transparent&hide_border=true" height="185" alt="Most used languages" />
 </p>
 
 <p align="center">
